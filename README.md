@@ -55,3 +55,7 @@ Some portions of the project were developed with assistance from AI.
 
 I had trouble getting the audio and input systems working correctly, so I used **Claude** to help implement those features and clean up the source code a bit.
 
+## About the future of this project
+
+I might try adding support for Game Boy Color and Game Boy Advance, and maybe, just MAYBE, Nintendo DS emulation in the future.
+
