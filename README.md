@@ -44,6 +44,7 @@ Mobile and HTML5 builds may run but are currently not recommended. Support will 
 | B Button | L |
 | START | ENTER |
 | SELECT | SHIFT |
+| F1 | Some CPU debug text |
 
 ### Controller Support
 
