@@ -50,6 +50,10 @@ Mobile and HTML5 builds may run but are currently not recommended. Support will 
 
 Game controller support is also implemented.
 
+## ROM loading
+
+Just drag the .gb ROM onto the FlixelBoy.exe file and watch the magic happen.
+
 ## AI Usage & Acknowledgements
 
 Some portions of the project were developed with assistance from AI.
